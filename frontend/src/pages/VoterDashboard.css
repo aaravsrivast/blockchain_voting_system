@@ -1,0 +1,78 @@
+.voter-dashboard .dashboard-header {
+  margin-bottom: 1.5rem;
+}
+
+.voter-dashboard h1 {
+  margin: 0 0 0.5rem;
+}
+
+.wallet-display {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.wallet-display code {
+  background: var(--surface-hover);
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8125rem;
+}
+
+.admin-badge {
+  margin-left: 0.5rem;
+  padding: 0.125rem 0.5rem;
+  background: var(--primary-light);
+  color: var(--primary);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.voter-status-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.status-card {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.status-card.active {
+  border-color: var(--success);
+  background: #f0fdf4;
+}
+
+.status-card .card-icon {
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.status-card h3 {
+  margin: 0 0 0.25rem;
+  font-size: 0.9375rem;
+}
+
+.status-card p {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .voter-status-cards {
+    grid-template-columns: 1fr;
+  }
+}

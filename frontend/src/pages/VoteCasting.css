@@ -1,0 +1,23 @@
+.vote-page h1 {
+  margin: 0 0 0.25rem;
+}
+
+.vote-section {
+  margin-top: 1.5rem;
+}
+
+.vote-section h2 {
+  font-size: 1.125rem;
+  margin: 0 0 1rem;
+}
+
+.vote-action {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.vote-confirm {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}

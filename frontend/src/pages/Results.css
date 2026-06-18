@@ -1,0 +1,35 @@
+.results-page .results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.results-page h1 {
+  margin: 0 0 0.25rem;
+}
+
+.results-content {
+  margin-top: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+
+.results-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.results-footer p {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+  .results-page .results-header {
+    flex-direction: column;
+  }
+}
